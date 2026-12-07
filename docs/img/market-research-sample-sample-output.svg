@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-labelledby="t d">
+<title id="t">Demo output: Fit assessment at a glance</title>
+<desc id="d">Fit assessment at a glance. Demo output on synthetic data. Key figures: Companies assessed 12; Segments 6; Strong fit 4; Not a fit 4. Companies by fit rating: Strong fit 4; Possible fit 4; Not a fit 4.</desc>
+<rect width="1200" height="390" fill="#0A1728"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<rect x="32" y="24" width="262" height="28" rx="14" fill="none" stroke="#45D4C3"/>
+<text x="48" y="43" font-size="14" font-weight="700" letter-spacing="1" fill="#45D4C3">DEMO OUTPUT · SYNTHETIC</text>
+<text x="308" y="43" font-size="15" fill="#A9B8CC">from data/company-fit-assessment.csv</text>
+<text x="32" y="92" font-size="26" font-weight="700" fill="#E8EEF5">Fit assessment at a glance</text>
+<rect x="32" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="48" y="152" font-size="34" font-weight="700" fill="#45D4C3">12</text>
+<text x="48" y="177" font-size="14" fill="#A9B8CC">Companies assessed</text>
+<rect x="320" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="336" y="152" font-size="34" font-weight="700" fill="#45D4C3">6</text>
+<text x="336" y="177" font-size="14" fill="#A9B8CC">Segments</text>
+<rect x="608" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="624" y="152" font-size="34" font-weight="700" fill="#45D4C3">4</text>
+<text x="624" y="177" font-size="14" fill="#A9B8CC">Strong fit</text>
+<rect x="896" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="912" y="152" font-size="34" font-weight="700" fill="#45D4C3">4</text>
+<text x="912" y="177" font-size="14" fill="#A9B8CC">Not a fit</text>
+<text x="32" y="222" font-size="15" font-weight="600" fill="#E8EEF5">Companies by fit rating</text>
+<text x="32" y="255" font-size="14" fill="#E8EEF5">Strong fit</text>
+<rect x="300" y="241" width="520" height="18" rx="3" fill="#45D4C3"/>
+<text x="830" y="255" font-size="14" fill="#E8EEF5">4</text>
+<text x="32" y="289" font-size="14" fill="#E8EEF5">Possible fit</text>
+<rect x="300" y="275" width="520" height="18" rx="3" fill="#45D4C3"/>
+<text x="830" y="289" font-size="14" fill="#E8EEF5">4</text>
+<text x="32" y="323" font-size="14" fill="#E8EEF5">Not a fit</text>
+<rect x="300" y="309" width="520" height="18" rx="3" fill="#45D4C3"/>
+<text x="830" y="323" font-size="14" fill="#E8EEF5">4</text>
+<text x="32" y="372" font-size="13" fill="#A9B8CC">Figures are counts produced by this repository's code on its own synthetic sample. Not client results.</text>
+</g></svg>

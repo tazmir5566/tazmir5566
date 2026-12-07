@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Tazmir Hossain — B2B Lead Warriors. B2B Lead Generation and Data Research Specialist.">
+  <img src="banner.svg" width="100%" alt="Tazmir Hossain — B2B Lead Warriors. AI-Assisted B2B Lead Generation and Data Research Specialist, CRM enrichment and automation.">
 </p>
 
-## Hi, I'm Tazmir Hossain
+## AI-Assisted B2B Lead Generation & Data Research Specialist
 
-I run **B2B Lead Warriors** from Khulna, Bangladesh. I help sales and marketing teams build targeted prospect lists, enrich CRM records and improve data quality through structured research and practical AI-assisted automation.
+**CRM enrichment and automation.** I'm Tazmir Hossain. I run **B2B Lead Warriors** from Khulna, Bangladesh. I help sales and marketing teams build targeted prospect lists, enrich CRM records and improve data quality through structured research and practical AI-assisted automation, with a source and a date on every detail and the limits stated plainly.
 
-[Business website](https://www.b2bleadwarriors.com/) · [Portfolio site](https://tazmir5566.github.io/tazmir5566/) · [LinkedIn](https://www.linkedin.com/in/tazmir-h-leadgenerationb2bleadwarrior/) · [Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
+[Start a project](https://www.b2bleadwarriors.com/contact/) · [Business website](https://www.b2bleadwarriors.com/) · [Portfolio site](https://tazmir5566.github.io/tazmir5566/) · [LinkedIn](https://www.linkedin.com/in/tazmir-h-leadgenerationb2bleadwarrior/) · [Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
 
 ## Track record
 
@@ -17,8 +17,9 @@ Figures as of December 8, 2026, from an Upwork account screenshot provided by Ta
 ## Services
 
 - **Prospect lists** — Companies and decision-makers matched to your criteria.
-- **Contact research** — Verified business emails; direct and mobile numbers where available.
-- **Data cleaning and enrichment** — Deduplication, formatting and missing fields.
+- **Contact research** — Business emails with a recorded status; direct and mobile numbers where available.
+- **Data cleaning and CRM-ready enrichment** — Deduplication, formatting, missing fields and import files for HubSpot, Salesforce, GoHighLevel or Airtable.
+- **AI-assisted research workflows** — Repeatable steps where any AI-derived value is labelled and reviewed, never passed off as sourced.
 - **Market and event research** — Market maps and exhibitor or attendee lists.
 - **LinkedIn prospecting** — Sales Navigator research and outreach support.
 
@@ -32,29 +33,30 @@ Figures as of December 8, 2026, from an Upwork account screenshot provided by Ta
 
 Email verification status and check dates are recorded; phone numbers are marked as sourced unless independently checked.
 
-## Work samples
+## Eight demonstration projects
 
-Demonstration projects built with **synthetic data** — they show structure and method, not client work.
+Each repository has a cover, a quickstart, a reproducible demo output, automated tests, a GitHub Actions workflow and a plain statement of what it does **not** do. They are built on **synthetic data** and show structure and method, not client work.
 
-- **[B2B Lead Research Sample](https://github.com/tazmir5566/b2b-lead-research-sample)** — 15-record prospect list with a data dictionary, quality checklist and a delivery schema that keeps source, date and verification in separate fields, with CRM field mappings and a validator.
-- **[Data Cleaning and Quality Check](https://github.com/tazmir5566/data-cleaning-quality-check)** — 20 messy rows cleaned to 18, with an issue log and cleaning rules, plus a small Python tool that repeats the cleaning, keeps the raw file and an audit log, checks email syntax and domain format (not deliverability), maps to CRM import files and builds a local QA dashboard.
-- **[Market Research Sample](https://github.com/tazmir5566/market-research-sample)** — 12 companies assessed against four criteria, with reasons and tests that re-check every rating against the written rules.
+| Project | What it shows |
+| --- | --- |
+| **[B2B Lead Research Sample](https://github.com/tazmir5566/b2b-lead-research-sample)** | A delivery format where every contact, email and phone carries its own source, date and verification fields, with CRM mappings and a validator. |
+| **[Data Cleaning and Quality Check](https://github.com/tazmir5566/data-cleaning-quality-check)** | 20 messy rows cleaned to 18 with an issue log, plus a tested tool: raw file kept, audit log, CRM import files, local QA dashboard. |
+| **[Market Research Sample](https://github.com/tazmir5566/market-research-sample)** | 12 fictional companies rated on four written criteria, with reasons and tests that re-check every rating. |
+| **[AI-Assisted Lead Research Pipeline](https://github.com/tazmir5566/ai-assisted-lead-research-pipeline)** | Offline research pipeline: source and date on every value; AI-derived values kept separate and flagged for review. No live provider. |
+| **[Email Verification Report Dashboard](https://github.com/tazmir5566/email-verification-report-dashboard)** | Merges synthetic provider reports into four status classes, flags disagreements, builds a local interactive dashboard. Verifies nothing. |
+| **[CRM Enrichment Sync Demo](https://github.com/tazmir5566/crm-enrichment-sync-demo)** | Dry-run plan of creates, updates, skips and conflicts with field mapping and policies; applies only to a mock CRM. |
+| **[ICP Lead Scoring Engine](https://github.com/tazmir5566/icp-lead-scoring-engine)** | Configurable weighted scoring with evidence per criterion and explicit missing-data handling. |
+| **[Sheets Lead Management](https://github.com/tazmir5566/sheets-lead-management)** | Google Sheets tracker with status rules, duplicate and format flags, and a dashboard. Logic tested offline; not yet run inside Google Sheets. |
 
-The Lead Research Sample repo also includes a small **public company-level sample**: five real companies taken only from their own websites, each with the source page and the date it was read. It contains no people, emails or phone numbers.
+The Lead Research Sample repo also includes a small **public company-level sample**: five real companies taken only from their own websites, each with the source page and the date it was read. It contains no people, emails or phone numbers. Try the [local email report dashboard demo](https://tazmir5566.github.io/tazmir5566/demo/email-report-dashboard.html) or see all demo outputs on the [portfolio site](https://tazmir5566.github.io/tazmir5566/).
 
 The code in these repositories comes with automated tests and a GitHub Actions workflow, and is released under the MIT License.
 
-## New tools (December 2026)
+## What is and is not tested
 
-Five more demonstration projects on synthetic data. Each has a quickstart, tests and a CI workflow, and states what it does **not** do.
-
-- **[AI-Assisted Lead Research Pipeline](https://github.com/tazmir5566/ai-assisted-lead-research-pipeline)** — Offline company research pipeline: dedupe, source and date on every value, an optional adapter that labels AI-derived values for review. No live provider, no AI calls.
-- **[Email Verification Report Dashboard](https://github.com/tazmir5566/email-verification-report-dashboard)** — Imports synthetic provider reports, normalises labels, dedupes, flags disagreements and builds a local interactive dashboard. It verifies nothing.
-- **[CRM Enrichment Sync Demo](https://github.com/tazmir5566/crm-enrichment-sync-demo)** — Dry-run upsert planner with field mapping, conflict policies and a mock CRM. No real CRM is contacted.
-- **[ICP Lead Scoring Engine](https://github.com/tazmir5566/icp-lead-scoring-engine)** — Configurable weighted scoring with evidence per criterion, missing-data handling and an explainable ranking.
-- **[Sheets Lead Management](https://github.com/tazmir5566/sheets-lead-management)** — Google Apps Script lead tracker: status rules, validation, duplicates, dashboard. Logic tested offline; not run inside Google Sheets.
-
-Email checks stay at syntax and format level, nothing here has been run against a live CRM, and no tool in these repositories sends email or scrapes websites. Try the [local email report dashboard demo](https://tazmir5566.github.io/tazmir5566/demo/email-report-dashboard.html).
+- Tested: each repository's own rules and sample outputs, by automated tests that run on every push.
+- Not tested: nothing here has been run against a live CRM, and the Google Sheets tracker has not yet been run inside Google Sheets (only offline, against a fake).
+- Not claimed: email deliverability. Email checks cover syntax and format only, and no tool here sends email, scrapes websites or calls a paid service.
 
 ## Responsible data handling
 

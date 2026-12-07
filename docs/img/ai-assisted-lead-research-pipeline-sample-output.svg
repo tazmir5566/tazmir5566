@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 424" width="1200" height="424" role="img" aria-labelledby="t d">
+<title id="t">Demo output: Pipeline run summary</title>
+<desc id="d">Pipeline run summary. Demo output on synthetic data. Key figures: Input rows 8; Found in fixture 5; Not found (nothing guessed) 1; Rejected or duplicate 2. What happened to each input row: Found 5; Not found 1; Duplicate domain 1; Invalid domain 1.</desc>
+<rect width="1200" height="424" fill="#0A1728"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<rect x="32" y="24" width="262" height="28" rx="14" fill="none" stroke="#45D4C3"/>
+<text x="48" y="43" font-size="14" font-weight="700" letter-spacing="1" fill="#45D4C3">DEMO OUTPUT · SYNTHETIC</text>
+<text x="308" y="43" font-size="15" fill="#A9B8CC">fixture provider, no AI adapter</text>
+<text x="32" y="92" font-size="26" font-weight="700" fill="#E8EEF5">Pipeline run summary</text>
+<rect x="32" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="48" y="152" font-size="34" font-weight="700" fill="#45D4C3">8</text>
+<text x="48" y="177" font-size="14" fill="#A9B8CC">Input rows</text>
+<rect x="320" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="336" y="152" font-size="34" font-weight="700" fill="#45D4C3">5</text>
+<text x="336" y="177" font-size="14" fill="#A9B8CC">Found in fixture</text>
+<rect x="608" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="624" y="152" font-size="34" font-weight="700" fill="#45D4C3">1</text>
+<text x="624" y="177" font-size="14" fill="#A9B8CC">Not found (nothing guessed)</text>
+<rect x="896" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="912" y="152" font-size="34" font-weight="700" fill="#45D4C3">2</text>
+<text x="912" y="177" font-size="14" fill="#A9B8CC">Rejected or duplicate</text>
+<text x="32" y="222" font-size="15" font-weight="600" fill="#E8EEF5">What happened to each input row</text>
+<text x="32" y="255" font-size="14" fill="#E8EEF5">Found</text>
+<rect x="300" y="241" width="520" height="18" rx="3" fill="#45D4C3"/>
+<text x="830" y="255" font-size="14" fill="#E8EEF5">5</text>
+<text x="32" y="289" font-size="14" fill="#E8EEF5">Not found</text>
+<rect x="300" y="275" width="104" height="18" rx="3" fill="#45D4C3"/>
+<text x="414" y="289" font-size="14" fill="#E8EEF5">1</text>
+<text x="32" y="323" font-size="14" fill="#E8EEF5">Duplicate domain</text>
+<rect x="300" y="309" width="104" height="18" rx="3" fill="#45D4C3"/>
+<text x="414" y="323" font-size="14" fill="#E8EEF5">1</text>
+<text x="32" y="357" font-size="14" fill="#E8EEF5">Invalid domain</text>
+<rect x="300" y="343" width="104" height="18" rx="3" fill="#45D4C3"/>
+<text x="414" y="357" font-size="14" fill="#E8EEF5">1</text>
+<text x="32" y="406" font-size="13" fill="#A9B8CC">Figures are counts produced by this repository's code on its own synthetic sample. Not client results.</text>
+</g></svg>

@@ -1,26 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
   <title id="t">Tazmir Hossain — B2B Lead Warriors</title>
-  <desc id="d">Banner reading Tazmir Hossain, B2B Lead Warriors, B2B Lead Generation and Data Research Specialist.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1A2E"/>
-      <stop offset="1" stop-color="#11263F"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="300" rx="16" fill="url(#bg)"/>
-  <g stroke="#1F3A57" stroke-width="1" opacity="0.6">
-    <line x1="940" y1="0" x2="940" y2="300"/>
-    <line x1="1020" y1="0" x2="1020" y2="300"/><line x1="1100" y1="0" x2="1100" y2="300"/>
-    <line x1="1180" y1="0" x2="1180" y2="300"/>
-    <line x1="900" y1="70" x2="1280" y2="70"/><line x1="900" y1="150" x2="1280" y2="150"/>
-    <line x1="900" y1="230" x2="1280" y2="230"/>
+  <desc id="d">Banner on a navy background reading B2B Lead Warriors, Tazmir Hossain, AI-Assisted B2B Lead Generation and Data Research Specialist, CRM enrichment and automation. A small network of connected points in teal sits on the right.</desc>
+  <rect width="1280" height="300" fill="#0A1728"/>
+  <rect x="64" y="52" width="6" height="196" fill="#45D4C3"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="92" y="84" font-size="17" letter-spacing="3" font-weight="600" fill="#45D4C3">B2B Lead Warriors</text>
+    <text x="92" y="150" font-size="52" font-weight="700" fill="#E8EEF5">Tazmir Hossain</text>
+    <text x="92" y="196" font-size="24" fill="#E8EEF5">AI-Assisted B2B Lead Generation &amp; Data Research Specialist</text>
+    <text x="92" y="236" font-size="19" fill="#A9B8CC">CRM enrichment and automation · Sources, dates and limits on every list</text>
   </g>
-  <g fill="#2DD4BF">
-    <circle cx="940" cy="70" r="5"/><circle cx="1100" cy="150" r="5"/><circle cx="1020" cy="230" r="5"/>
-    <circle cx="1180" cy="70" r="3" opacity="0.6"/>
-  </g>
-  <rect x="80" y="72" width="8" height="156" rx="4" fill="#2DD4BF"/>
-  <text x="116" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="62" font-weight="700" fill="#F1F5F9">Tazmir Hossain</text>
-  <text x="116" y="176" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="600" fill="#2DD4BF">B2B Lead Warriors</text>
-  <text x="116" y="220" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" fill="#A8B5C7">B2B Lead Generation &amp; Data Research Specialist</text>
+  <g transform="translate(1020 70)"><line x1="0" y1="10" x2="80" y2="40" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="30" y1="70" x2="80" y2="40" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="30" y1="70" x2="90" y2="110" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="10" y1="130" x2="90" y2="110" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="80" y1="40" x2="160" y2="75" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><line x1="90" y1="110" x2="160" y2="75" stroke="#45D4C3" stroke-opacity="0.45" stroke-width="2"/><circle cx="0" cy="10" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="30" cy="70" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="10" cy="130" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="80" cy="40" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="90" cy="110" r="6" fill="#0A1728" stroke="#45D4C3" stroke-width="2"/><circle cx="160" cy="75" r="12" fill="#45D4C3" stroke="#45D4C3" stroke-width="2"/></g>
 </svg>

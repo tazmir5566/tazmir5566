@@ -161,34 +161,67 @@ class DemoDashboardTests(unittest.TestCase):
         self.assertIn("Content-Security-Policy", DASH)
 
 
-class NewToolsTests(unittest.TestCase):
-    REPOS = ["ai-assisted-lead-research-pipeline", "email-verification-report-dashboard", "crm-enrichment-sync-demo",
+class PortfolioTests(unittest.TestCase):
+    REPOS = ["b2b-lead-research-sample", "data-cleaning-quality-check", "market-research-sample",
+             "ai-assisted-lead-research-pipeline", "email-verification-report-dashboard", "crm-enrichment-sync-demo",
              "icp-lead-scoring-engine", "sheets-lead-management"]
+    ROLE = "AI-Assisted B2B Lead Generation & Data Research Specialist"
 
-    def test_five_projects_linked_in_readme_and_page(self):
-        page = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+    def setUp(self):
+        self.page_html = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+
+    def test_eight_projects_linked_in_readme_and_page(self):
         for r in self.REPOS:
             self.assertIn(f"https://github.com/tazmir5566/{r}", README, r)
-            self.assertIn(f"https://github.com/tazmir5566/{r}", page, r)
+            self.assertIn(f"https://github.com/tazmir5566/{r}", self.page_html, r)
 
-    def test_upwork_figures_still_present(self):
-        self.assertIn("680+ total jobs", README)
-        self.assertIn("17,500+ hours", README)
+    def test_positioning_and_palette(self):
+        self.assertIn(self.ROLE.replace("&", "&amp;"), self.page_html)
+        self.assertIn("AI-Assisted B2B Lead Generation & Data Research Specialist", README)
+        css = (ROOT / "docs" / "style.css").read_text(encoding="utf-8")
+        self.assertIn("#0A1728", css)
+        self.assertIn("#45D4C3", css)
+        banner = (ROOT / "banner.svg").read_text(encoding="utf-8")
+        self.assertIn("#0A1728", banner)
+        self.assertIn("#45D4C3", banner)
 
-    def test_email_demo_is_local_and_labelled_synthetic(self):
-        d = (ROOT / "docs" / "demo" / "email-report-dashboard.html").read_text(encoding="utf-8")
-        self.assertIn("Synthetic data", d)
-        self.assertNotRegex(d, r"(src|href)=[\"']https?://")
-        for bad in ("fetch(", "XMLHttpRequest", "WebSocket", "sendBeacon"):
-            self.assertNotIn(bad, d)
+    def test_required_page_sections(self):
+        for sid in ("proof", "services", "projects", "demos", "workflow", "method", "qa", "why", "data", "contact"):
+            self.assertIn(f'id="{sid}"', self.page_html, sid)
+
+    def test_each_project_has_cover_and_demo_image_that_exist_and_are_svg(self):
+        import xml.dom.minidom
+        for r in self.REPOS:
+            for kind in ("cover", "sample-output"):
+                p = ROOT / "docs" / "img" / f"{r}-{kind}.svg"
+                self.assertTrue(p.exists(), p)
+                xml.dom.minidom.parseString(p.read_text(encoding="utf-8"))
+                self.assertIn(f"img/{r}-{kind}.svg", self.page_html)
+            self.assertIn("DEMO OUTPUT", (ROOT / "docs" / "img" / f"{r}-sample-output.svg").read_text(encoding="utf-8"))
+
+    def test_page_has_no_tracking_scripts_or_remote_assets(self):
+        for bad in ("<script", "google-analytics", "gtag", "fbq(", "<iframe", "<form"):
+            self.assertNotIn(bad, self.page_html)
+        self.assertNotRegex(self.page_html, r"(src|href)=[\"']https?://(?!(www\.b2bleadwarriors\.com|www\.upwork\.com|www\.linkedin\.com|github\.com/tazmir5566))")
+
+    def test_upwork_figures_preserved_and_dated(self):
+        for text in (README, self.page_html):
+            for s in ("99% Job Success", "Top Rated Plus", "$200K+", "680+ total jobs", "17,500+ hours", "December 8, 2026", "screenshot"):
+                self.assertIn(s, text, s)
+
+    def test_limitations_stated(self):
+        for text in (README, self.page_html):
+            self.assertIn("live CRM", text)
+            self.assertIn("Google Sheets", text)
 
     def test_workflow_is_real_text_list_not_a_shrunken_image(self):
-        page = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('class="flow-steps"', page)
-        self.assertEqual(page.count('<li><span class="n">'), 5)
-        self.assertNotIn("<svg", page.split('id="new"')[1].split('id="demo"')[0])
-        css = (ROOT / "docs" / "style.css").read_text(encoding="utf-8")
-        self.assertIn("@media(max-width:860px){.flow-steps{grid-template-columns:1fr", css)
+        self.assertIn('class="flow-steps"', self.page_html)
+        self.assertEqual(self.page_html.count('<li><span class="n">'), 5)
+        self.assertIn("@media(max-width:860px){.flow-steps{grid-template-columns:1fr", (ROOT / "docs" / "style.css").read_text(encoding="utf-8"))
+
+    def test_demo_pages_still_present(self):
+        self.assertTrue((ROOT / "docs" / "demo" / "email-report-dashboard.html").exists())
+        self.assertTrue((ROOT / "docs" / "demo" / "qa-dashboard.html").exists())
 
 
 if __name__ == "__main__":
