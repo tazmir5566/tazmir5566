@@ -16,3 +16,6 @@ h2{font-size:22px;margin:0 0 12px;border-left:6px solid var(--teal);padding-left
 ol.steps{padding-left:22px}.note{background:#fff7e0;border:1px solid #e9d28a;border-radius:8px;padding:12px 14px;font-size:15px}
 footer{border-top:1px solid var(--line);padding:20px;color:var(--muted);font-size:14px;text-align:center}
 @media (prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-1px)}}
+
+.flow{margin:12px 0}.flow svg{width:100%;height:auto;max-width:900px}.flow figcaption{color:var(--muted);font-size:14px}
+@media(max-width:640px){.flow svg{min-width:640px}.flow{overflow-x:auto}}

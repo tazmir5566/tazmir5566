@@ -15,7 +15,7 @@ UPWORK = "https://www.upwork.com/freelancers/tazmirleadgenerationdatamining"
 ALLOWED_EXTERNAL = re.compile(
     r"^(https://www\.b2bleadwarriors\.com/(contact/)?"
     r"|https://www\.upwork\.com/freelancers/tazmirleadgenerationdatamining"
-    r"|https://tazmir5566\.github\.io/tazmir5566/"
+    r"|https://tazmir5566\.github\.io/tazmir5566/(demo/[a-z-]+\.html)?"
     r"|https://www\.linkedin\.com/in/tazmir-h-leadgenerationb2bleadwarrior/"
     r"|https://github\.com/tazmir5566(/[A-Za-z0-9._-]+)?)$"
 )
@@ -159,6 +159,33 @@ class DemoDashboardTests(unittest.TestCase):
         self.assertIn("Synthetic data", DASH)
         self.assertNotRegex(DASH.lower(), r"<script|https?://|@[a-z0-9-]+\.")
         self.assertIn("Content-Security-Policy", DASH)
+
+
+class NewToolsTests(unittest.TestCase):
+    REPOS = ["ai-assisted-lead-research-pipeline", "email-verification-report-dashboard", "crm-enrichment-sync-demo",
+             "icp-lead-scoring-engine", "sheets-lead-management"]
+
+    def test_five_projects_linked_in_readme_and_page(self):
+        page = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        for r in self.REPOS:
+            self.assertIn(f"https://github.com/tazmir5566/{r}", README, r)
+            self.assertIn(f"https://github.com/tazmir5566/{r}", page, r)
+
+    def test_upwork_figures_still_present(self):
+        self.assertIn("680+ total jobs", README)
+        self.assertIn("17,500+ hours", README)
+
+    def test_email_demo_is_local_and_labelled_synthetic(self):
+        d = (ROOT / "docs" / "demo" / "email-report-dashboard.html").read_text(encoding="utf-8")
+        self.assertIn("Synthetic data", d)
+        self.assertNotRegex(d, r"(src|href)=[\"']https?://")
+        for bad in ("fetch(", "XMLHttpRequest", "WebSocket", "sendBeacon"):
+            self.assertNotIn(bad, d)
+
+    def test_page_has_diagram_with_text_alternative(self):
+        page = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("<desc", page)
+        self.assertIn("role=\"img\"", page)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Email report dashboard (synthetic demo)</title><style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#555;--bd:#d0d0d0;--ok:#1b6e3c;--bad:#a12222;--ca:#8a5a00;--un:#445}
+@media(prefers-color-scheme:dark){:root{--bg:#161616;--fg:#eee;--mut:#aaa;--bd:#444;--ok:#6fd49a;--bad:#ff8a8a;--ca:#f0c070;--un:#a9b4d0}}
+body{font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:1rem;max-width:62rem;margin-inline:auto}
+.banner{border:2px solid var(--ca);padding:.6rem .8rem;border-radius:6px;margin:.8rem 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6rem}
+.card{border:1px solid var(--bd);border-radius:6px;padding:.5rem .7rem}.card b{font-size:1.5rem;display:block}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--bd);padding:.35rem .4rem;text-align:left;vertical-align:top}
+.wrap{overflow-x:auto}.valid{color:var(--ok)}.invalid{color:var(--bad)}.catch_all{color:var(--ca)}.unknown{color:var(--un)}
+label,select,input,button{font:inherit}input,select{padding:.25rem;margin:.2rem .4rem .2rem 0}
+.bar{display:flex;height:.9rem;border-radius:4px;overflow:hidden;border:1px solid var(--bd)}.bar i{display:block}
+.sr{position:absolute;left:-9999px}
+</style></head><body>
+<h1>Email verification report dashboard</h1>
+<div class="banner"><b>Synthetic data. Nothing was verified here.</b> This page summarises result labels copied from provider reports
+(provider_a_report.csv (provider_a), provider_b_report.csv (provider_b)). It does not check any address, does not send email and makes no deliverability claim. Statuses are only as good as the report they came from.</div>
+<div class="cards"><div class="card"><span class="valid">valid</span><b>4</b>40.0%</div><div class="card"><span class="invalid">invalid</span><b>2</b>20.0%</div><div class="card"><span class="catch_all">catch-all</span><b>1</b>10.0%</div><div class="card"><span class="unknown">unknown</span><b>3</b>30.0%</div><div class="card">unique emails<b>10</b></div><div class="card">duplicates removed<b>5</b></div><div class="card">conflicts<b>1</b></div><div class="card">rejected rows<b>1</b></div></div>
+<p class="sr" id="barlabel">Share of each status</p><div class="bar" role="img" aria-labelledby="barlabel"><i style="width:40.0%;background:var(--ok)" title="valid: 4"></i><i style="width:20.0%;background:var(--bad)" title="invalid: 2"></i><i style="width:10.0%;background:var(--ca)" title="catch_all: 1"></i><i style="width:30.0%;background:var(--un)" title="unknown: 3"></i></div>
+<h2>Records</h2>
+<div><label>Search <input id="q" type="search" placeholder="part of an email"></label>
+<label>Status <select id="s"><option value="">all</option><option>valid</option><option>invalid</option><option>catch_all</option><option>unknown</option></select></label>
+<label><input id="c" type="checkbox"> conflicts only</label> <span id="n" role="status"></span></div>
+<div class="wrap"><table id="t"><thead><tr><th>Email</th><th>Status</th><th>Reports disagree</th><th>Reports</th><th>Reasons in report</th></tr></thead><tbody></tbody></table></div>
+<h2>Rejected rows</h2><ul><li>provider_a line 9: not a syntactically valid email</li></ul>
+<script type="application/json" id="data">{"records": [{"email": "amira.khan@northwind-demo.example", "status": "valid", "conflict": false, "providers": ["provider_a", "provider_b"], "reasons": []}, {"email": "jo.nguyen@oakline-demo.example", "status": "unknown", "conflict": false, "providers": ["provider_a"], "reasons": ["no response (synthetic)"]}, {"email": "lee.park@harborworks.example", "status": "invalid", "conflict": false, "providers": ["provider_a", "provider_b"], "reasons": ["mailbox does not exist (synthetic)", "no_mailbox (synthetic)"]}, {"email": "mia.chen@harborworks.example", "status": "valid", "conflict": false, "providers": ["provider_a", "provider_b"], "reasons": []}, {"email": "nora.vik@quietmeadow.example", "status": "unknown", "conflict": false, "providers": ["provider_b"], "reasons": ["timeout (synthetic)"]}, {"email": "omar.said@brightcart.example", "status": "invalid", "conflict": true, "providers": ["provider_a", "provider_b"], "reasons": ["disabled_mailbox (synthetic)"]}, {"email": "priya.rao@northwind-demo.example", "status": "valid", "conflict": false, "providers": ["provider_a"], "reasons": []}, {"email": "ravi.das@oakline-demo.example", "status": "valid", "conflict": false, "providers": ["provider_b"], "reasons": []}, {"email": "sam.ortiz@brightcart.example", "status": "catch_all", "conflict": false, "providers": ["provider_a", "provider_b"], "reasons": ["domain accepts all addresses (synthetic)", "catch_all_domain (synthetic)"]}, {"email": "tess.holm@quietmeadow.example", "status": "unknown", "conflict": false, "providers": ["provider_a"], "reasons": ["unmapped label 'pending'; unrecognised label in this report"]}]}</script><script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const tb=document.querySelector('#t tbody'),q=document.getElementById('q'),s=document.getElementById('s'),c=document.getElementById('c'),n=document.getElementById('n');
+function draw(){const t=q.value.trim().toLowerCase();let k=0;tb.textContent='';
+for(const r of D.records){if(s.value&&r.status!==s.value)continue;if(c.checked&&!r.conflict)continue;if(t&&!r.email.includes(t))continue;k++;
+const tr=tb.insertRow();let x=tr.insertCell();x.textContent=r.email;x=tr.insertCell();x.textContent=r.status.replace('_','-');x.className=r.status;
+x=tr.insertCell();x.textContent=r.conflict?'yes':'';x=tr.insertCell();x.textContent=r.providers.join(', ');x=tr.insertCell();x.textContent=r.reasons.join(' | ');}
+n.textContent=k+' of '+D.records.length+' shown';}
+[q,s,c].forEach(e=>e.addEventListener('input',draw));draw();
+</script></body></html>

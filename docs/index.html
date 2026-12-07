@@ -28,6 +28,37 @@
       <article class="card"><h3><a href="https://github.com/tazmir5566/market-research-sample">Market Research Sample</a></h3><p>12 companies assessed against four criteria, with a reason for each rating and tests that re-check every rating against the written rules.</p></article>
     </div>
   </section>
+  <section aria-labelledby="new">
+    <h2 id="new">New tools</h2>
+    <p>Five demonstration projects on synthetic data, each with tests and CI. None sends email, scrapes, calls a paid service or writes to a real CRM.</p>
+    <figure class="flow">
+      <svg viewBox="0 0 900 120" role="img" aria-labelledby="flowt flowd" xmlns="http://www.w3.org/2000/svg">
+        <title id="flowt">How the five tools fit together</title>
+        <desc id="flowd">Research pipeline, then email report dashboard, then ICP scoring, then CRM sync plan, with the Sheets tracker as a manual workspace. Each step is a separate demo on synthetic data.</desc>
+        <g font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">
+          <g fill="#fff" stroke="#1f3a5f" stroke-width="1.5">
+            <rect x="8" y="30" width="160" height="60" rx="8"/><rect x="188" y="30" width="160" height="60" rx="8"/><rect x="368" y="30" width="160" height="60" rx="8"/><rect x="548" y="30" width="160" height="60" rx="8"/><rect x="728" y="30" width="164" height="60" rx="8"/>
+          </g>
+          <g fill="#1f3a5f"><text x="88" y="56">1 Research</text><text x="88" y="76" font-size="12">pipeline</text>
+          <text x="268" y="56">2 Email report</text><text x="268" y="76" font-size="12">dashboard</text>
+          <text x="448" y="56">3 ICP scoring</text><text x="448" y="76" font-size="12">engine</text>
+          <text x="628" y="56">4 CRM sync</text><text x="628" y="76" font-size="12">dry-run demo</text>
+          <text x="810" y="56">5 Sheets lead</text><text x="810" y="76" font-size="12">management</text></g>
+          <g stroke="#1f3a5f" stroke-width="2" fill="none"><path d="M168 60h20M348 60h20M528 60h20M708 60h20"/></g>
+        </g>
+      </svg>
+      <figcaption>Each step is a separate demo you can run on its own. The arrows show the order in a typical workflow, not a connected system.</figcaption>
+    </figure>
+    <div class="grid">
+      <article class="card"><h3><a href="https://github.com/tazmir5566/ai-assisted-lead-research-pipeline">AI-Assisted Lead Research Pipeline</a></h3><p>Offline company research pipeline: dedupe, source and date on every value, an optional adapter that labels AI-derived values for review. No live provider, no AI calls.</p></article>
+      <article class="card"><h3><a href="https://github.com/tazmir5566/email-verification-report-dashboard">Email Verification Report Dashboard</a></h3><p>Imports synthetic provider reports, normalises labels, dedupes, flags disagreements and builds a local interactive dashboard. It verifies nothing.</p></article>
+      <article class="card"><h3><a href="https://github.com/tazmir5566/crm-enrichment-sync-demo">CRM Enrichment Sync Demo</a></h3><p>Dry-run upsert planner with field mapping, conflict policies and a mock CRM. No real CRM is contacted.</p></article>
+      <article class="card"><h3><a href="https://github.com/tazmir5566/icp-lead-scoring-engine">ICP Lead Scoring Engine</a></h3><p>Configurable weighted scoring with evidence per criterion, missing-data handling and an explainable ranking.</p></article>
+      <article class="card"><h3><a href="https://github.com/tazmir5566/sheets-lead-management">Sheets Lead Management</a></h3><p>Google Apps Script lead tracker: status rules, validation, duplicates, dashboard. Logic tested offline; not run inside Google Sheets.</p></article>
+    </div>
+    <p><a class="btn primary" href="demo/email-report-dashboard.html">Open the email report dashboard demo</a></p>
+    <p><img src="img/email-dashboard-preview.png" alt="Preview of the email report dashboard: status counts, a filter bar and a table of synthetic records" width="1200" height="900" style="max-width:100%;height:auto" loading="lazy"></p>
+  </section>
   <section aria-labelledby="demo">
     <h2 id="demo">Demo: local QA dashboard</h2>
     <p>This page was produced by the cleaning tool from the synthetic sample. It shows counts and issue types only, never names or emails, and it loads nothing from the network.</p>
