@@ -82,7 +82,20 @@ class ReadmeTests(unittest.TestCase):
     def test_banner_and_milestones_kept(self):
         self.assertIn('src="banner.svg"', README)
         self.assertTrue((ROOT / "banner.svg").exists())
-        self.assertIn("Top Rated Plus on Upwork · $200K+ earned · 650+ jobs · 17,000+ hours worked", README)
+        self.assertIn("Top Rated Plus on Upwork · 99% Job Success · $200K+ earned · 680+ total jobs · 17,500+ hours", README)
+
+    def test_figures_current_attributed_and_not_stale(self):
+        page = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        for text in (README, page):
+            self.assertIn("December 8, 2026", text)
+            self.assertIn("screenshot", text)
+            self.assertIn("not only completed", text)
+            self.assertNotIn("650+", text)
+            self.assertNotIn("17,000+", text)
+            self.assertIn("99% Job Success", text)
+
+    def test_public_sample_exception_stated(self):
+        self.assertIn("public-company-sample.csv", README)
 
     def test_data_handling_section_present(self):
         self.assertIn("## Responsible data handling", README)

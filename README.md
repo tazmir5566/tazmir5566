@@ -10,9 +10,9 @@ I run **B2B Lead Warriors** from Khulna, Bangladesh. I help sales and marketing 
 
 ## Track record
 
-Top Rated Plus on Upwork · $200K+ earned · 650+ jobs · 17,000+ hours worked
+Top Rated Plus on Upwork · 99% Job Success · $200K+ earned · 680+ total jobs · 17,500+ hours
 
-Reported career milestones; see my Upwork profile for current figures. The repositories below are demonstrations on synthetic data, not client work.
+Figures as of December 8, 2026, from an Upwork account screenshot provided by Tazmir Hossain (684 total jobs, 17,521 total hours). Total jobs include all contracts, not only completed ones; see my Upwork profile for current figures. The repositories below are demonstrations on synthetic data, not client work.
 
 ## Services
 
@@ -48,7 +48,7 @@ The code in these repositories comes with automated tests and a GitHub Actions w
 
 Public demonstrations use fictional contacts or public company-level information. Client datasets, credentials and private contact details are not published. Research and outreach must respect applicable privacy requirements, including GDPR, CCPA and CAN-SPAM where relevant. Format checks are not proof of email deliverability.
 
-- No real personal data is published in these repositories. Sample people and companies are fictional and use reserved `.example` domains.
+- No real personal data is published in these repositories. Sample people and companies are fictional and use reserved `.example` domains, except `data/public-company-sample.csv` in the research-sample repo, which lists five real companies taken from their own public websites, with source URLs and dates checked and no personal data.
 - Client names are shown publicly only with written permission, and results are published only when they are verified and authorized.
 - An email is called verified only when a verification tool's result and date are on record. Catch-all or uncertain results are never presented as verified, and a missing email is marked "Not found", not guessed.
 - Tools here check formatting and syntax only. They do not claim an address can receive mail.
