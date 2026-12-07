@@ -182,10 +182,13 @@ class NewToolsTests(unittest.TestCase):
         for bad in ("fetch(", "XMLHttpRequest", "WebSocket", "sendBeacon"):
             self.assertNotIn(bad, d)
 
-    def test_page_has_diagram_with_text_alternative(self):
+    def test_workflow_is_real_text_list_not_a_shrunken_image(self):
         page = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
-        self.assertIn("<desc", page)
-        self.assertIn("role=\"img\"", page)
+        self.assertIn('class="flow-steps"', page)
+        self.assertEqual(page.count('<li><span class="n">'), 5)
+        self.assertNotIn("<svg", page.split('id="new"')[1].split('id="demo"')[0])
+        css = (ROOT / "docs" / "style.css").read_text(encoding="utf-8")
+        self.assertIn("@media(max-width:860px){.flow-steps{grid-template-columns:1fr", css)
 
 
 if __name__ == "__main__":

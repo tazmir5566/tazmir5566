@@ -32,22 +32,14 @@
     <h2 id="new">New tools</h2>
     <p>Five demonstration projects on synthetic data, each with tests and CI. None sends email, scrapes, calls a paid service or writes to a real CRM.</p>
     <figure class="flow">
-      <svg viewBox="0 0 900 120" role="img" aria-labelledby="flowt flowd" xmlns="http://www.w3.org/2000/svg">
-        <title id="flowt">How the five tools fit together</title>
-        <desc id="flowd">Research pipeline, then email report dashboard, then ICP scoring, then CRM sync plan, with the Sheets tracker as a manual workspace. Each step is a separate demo on synthetic data.</desc>
-        <g font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">
-          <g fill="#fff" stroke="#1f3a5f" stroke-width="1.5">
-            <rect x="8" y="30" width="160" height="60" rx="8"/><rect x="188" y="30" width="160" height="60" rx="8"/><rect x="368" y="30" width="160" height="60" rx="8"/><rect x="548" y="30" width="160" height="60" rx="8"/><rect x="728" y="30" width="164" height="60" rx="8"/>
-          </g>
-          <g fill="#1f3a5f"><text x="88" y="56">1 Research</text><text x="88" y="76" font-size="12">pipeline</text>
-          <text x="268" y="56">2 Email report</text><text x="268" y="76" font-size="12">dashboard</text>
-          <text x="448" y="56">3 ICP scoring</text><text x="448" y="76" font-size="12">engine</text>
-          <text x="628" y="56">4 CRM sync</text><text x="628" y="76" font-size="12">dry-run demo</text>
-          <text x="810" y="56">5 Sheets lead</text><text x="810" y="76" font-size="12">management</text></g>
-          <g stroke="#1f3a5f" stroke-width="2" fill="none"><path d="M168 60h20M348 60h20M528 60h20M708 60h20"/></g>
-        </g>
-      </svg>
-      <figcaption>Each step is a separate demo you can run on its own. The arrows show the order in a typical workflow, not a connected system.</figcaption>
+      <ol class="flow-steps" aria-label="Typical workflow order of the five tools">
+        <li><span class="n">1</span><strong>Research pipeline</strong><span class="d">Companies, sources, dates</span></li>
+        <li><span class="n">2</span><strong>Email report dashboard</strong><span class="d">Report labels, duplicates</span></li>
+        <li><span class="n">3</span><strong>ICP scoring engine</strong><span class="d">Weighted, explained ranking</span></li>
+        <li><span class="n">4</span><strong>CRM sync demo</strong><span class="d">Dry-run plan, mock CRM</span></li>
+        <li><span class="n">5</span><strong>Sheets lead management</strong><span class="d">Status rules, flags, counts</span></li>
+      </ol>
+      <figcaption>Each step is a separate demo you can run on its own. The order shows a typical workflow, not a connected system.</figcaption>
     </figure>
     <div class="grid">
       <article class="card"><h3><a href="https://github.com/tazmir5566/ai-assisted-lead-research-pipeline">AI-Assisted Lead Research Pipeline</a></h3><p>Offline company research pipeline: dedupe, source and date on every value, an optional adapter that labels AI-derived values for review. No live provider, no AI calls.</p></article>

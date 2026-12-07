@@ -17,5 +17,10 @@ ol.steps{padding-left:22px}.note{background:#fff7e0;border:1px solid #e9d28a;bor
 footer{border-top:1px solid var(--line);padding:20px;color:var(--muted);font-size:14px;text-align:center}
 @media (prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-1px)}}
 
-.flow{margin:12px 0}.flow svg{width:100%;height:auto;max-width:900px}.flow figcaption{color:var(--muted);font-size:14px}
-@media(max-width:640px){.flow svg{min-width:640px}.flow{overflow-x:auto}}
+
+.flow{margin:12px 0}.flow figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+.flow-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.flow-steps li{position:relative;background:#fff;border:1.5px solid #1f3a5f;border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;font-size:15px}
+.flow-steps .n{font-size:13px;color:var(--muted)}.flow-steps .d{font-size:13px;color:var(--muted)}
+.flow-steps li:not(:last-child)::after{content:"\2192";position:absolute;right:-20px;top:50%;transform:translateY(-50%);color:#1f3a5f;font-size:18px}
+@media(max-width:860px){.flow-steps{grid-template-columns:1fr;gap:20px}.flow-steps li{font-size:16px;padding:12px 14px}.flow-steps li:not(:last-child)::after{content:"\2193";right:auto;left:50%;top:auto;bottom:-20px;transform:translateX(-50%)}}
