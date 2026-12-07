@@ -15,6 +15,7 @@ UPWORK = "https://www.upwork.com/freelancers/tazmirleadgenerationdatamining"
 ALLOWED_EXTERNAL = re.compile(
     r"^(https://www\.b2bleadwarriors\.com/(contact/)?"
     r"|https://www\.upwork\.com/freelancers/tazmirleadgenerationdatamining"
+    r"|https://tazmir5566\.github\.io/tazmir5566/"
     r"|https://www\.linkedin\.com/in/tazmir-h-leadgenerationb2bleadwarrior/"
     r"|https://github\.com/tazmir5566(/[A-Za-z0-9._-]+)?)$"
 )
@@ -69,6 +70,7 @@ class ReadmeTests(unittest.TestCase):
         self.assertIn(f"]({WEBSITE})", README)
         self.assertIn(f"]({UPWORK})", README)
         self.assertIn("](https://www.linkedin.com/in/tazmir-h-leadgenerationb2bleadwarrior/)", README)
+        self.assertIn("](https://tazmir5566.github.io/tazmir5566/)", README)
         self.assertIn("practical AI-assisted automation", README)  # ChatGPT's published bio is preserved
 
     def test_branding_is_consistent(self):

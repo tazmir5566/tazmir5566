@@ -6,7 +6,7 @@
 
 I run **B2B Lead Warriors** from Khulna, Bangladesh. I help sales and marketing teams build targeted prospect lists, enrich CRM records and improve data quality through structured research and practical AI-assisted automation.
 
-[Business website](https://www.b2bleadwarriors.com/) · [LinkedIn](https://www.linkedin.com/in/tazmir-h-leadgenerationb2bleadwarrior/) · [Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
+[Business website](https://www.b2bleadwarriors.com/) · [Portfolio site](https://tazmir5566.github.io/tazmir5566/) · [LinkedIn](https://www.linkedin.com/in/tazmir-h-leadgenerationb2bleadwarrior/) · [Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
 
 ## Track record
 
@@ -40,7 +40,9 @@ Demonstration projects built with **synthetic data** — they show structure and
 - **[Data Cleaning and Quality Check](https://github.com/tazmir5566/data-cleaning-quality-check)** — 20 messy rows cleaned to 18, with an issue log and cleaning rules, plus a small Python tool that repeats the cleaning, keeps the raw file and an audit log, checks email syntax and domain format (not deliverability), maps to CRM import files and builds a local QA dashboard.
 - **[Market Research Sample](https://github.com/tazmir5566/market-research-sample)** — 12 companies assessed against four criteria, with reasons and tests that re-check every rating against the written rules.
 
-The code in these repositories comes with automated tests and a GitHub Actions workflow.
+The Lead Research Sample repo also includes a small **public company-level sample**: five real companies taken only from their own websites, each with the source page and the date it was read. It contains no people, emails or phone numbers.
+
+The code in these repositories comes with automated tests and a GitHub Actions workflow, and is released under the MIT License.
 
 ## Responsible data handling
 
@@ -67,5 +69,3 @@ Need a prospect list, a list cleaned, or research on a market or event?
 
 [Visit b2bleadwarriors.com](https://www.b2bleadwarriors.com/) · [Contact page](https://www.b2bleadwarriors.com/contact/) · [Hire me on Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
 
-<!-- After GitHub Pages is switched on (Settings > Pages > Deploy from branch: main, /docs folder), add this line above:
-     [Portfolio site](https://tazmir5566.github.io/tazmir5566/) -->
