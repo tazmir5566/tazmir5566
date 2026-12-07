@@ -4,11 +4,15 @@
 
 ## Hi, I'm Tazmir Hossain
 
-I run **B2B Lead Warriors** from Khulna, Bangladesh. I help sales and marketing teams find the right companies and decision-makers, and deliver that data in a clean, CRM-ready format.
+I run **B2B Lead Warriors** from Khulna, Bangladesh. I help sales and marketing teams build targeted prospect lists, enrich CRM records and improve data quality through structured research and practical AI-assisted automation.
+
+[Business website](https://www.b2bleadwarriors.com/) · [LinkedIn](https://www.linkedin.com/in/tazmir-h-leadgenerationb2bleadwarrior/) · [Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
 
 ## Track record
 
-Top Rated Plus on Upwork · $200K+ earned · 670+ jobs · 17,000+ hours worked
+Top Rated Plus on Upwork · $200K+ earned · 650+ jobs · 17,000+ hours worked
+
+Reported career milestones; see my Upwork profile for current figures.
 
 ## Services
 
@@ -40,13 +44,17 @@ Demonstration projects built with **synthetic data** — they show structure and
 
 | Purpose | Tools |
 | --- | --- |
-| Research | LinkedIn Sales Navigator, Apollo, Clay |
+| Research | LinkedIn Sales Navigator, Apollo, company websites |
 | Enrichment | ContactOut, Lusha, RocketReach, Hunter, Snov.io |
 | Verification | MillionVerifier, NeverBounce, ZeroBounce |
 | Delivery | Google Sheets, Microsoft Excel |
+
+## Responsible data handling
+
+Public demonstrations use fictional contacts or public company-level information. Client datasets, credentials and private contact details are not published. Research and outreach must respect applicable privacy requirements, including GDPR, CCPA and CAN-SPAM where relevant. Format checks are not proof of email deliverability.
 
 ## Contact
 
 Need a prospect list, a list cleaned, or research on a market or event?
 
-[Hire me on Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining) · [Email me](mailto:tazmir700@gmail.com)
+[Hire me on Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining) · [Business website and inquiries](https://www.b2bleadwarriors.com/)
