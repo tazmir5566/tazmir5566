@@ -6,9 +6,13 @@
 
 I run **B2B Lead Warriors** from Khulna, Bangladesh. I help sales and marketing teams find the right companies and decision-makers, and deliver that data in a clean, CRM-ready format.
 
+**Website:** [b2bleadwarriors.com](https://www.b2bleadwarriors.com/) · **Upwork:** [Top Rated Plus profile](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
+
 ## Track record
 
 Top Rated Plus on Upwork · $200K+ earned · 670+ jobs · 17,000+ hours worked
+
+These figures come from my Upwork profile. The repositories below are demonstrations on synthetic data, not client work.
 
 ## Services
 
@@ -32,9 +36,18 @@ Email verification status and check dates are recorded; phone numbers are marked
 
 Demonstration projects built with **synthetic data** — they show structure and method, not client work.
 
-- **[B2B Lead Research Sample](https://github.com/tazmir5566/b2b-lead-research-sample)** — 15-record prospect list with a data dictionary and quality checklist.
-- **[Data Cleaning and Quality Check](https://github.com/tazmir5566/data-cleaning-quality-check)** — 20 messy rows cleaned to 18, with an issue log and cleaning rules.
-- **[Market Research Sample](https://github.com/tazmir5566/market-research-sample)** — 12 companies assessed against four criteria, with reasons.
+- **[B2B Lead Research Sample](https://github.com/tazmir5566/b2b-lead-research-sample)** — 15-record prospect list with a data dictionary, quality checklist and a delivery schema that keeps source, date and verification in separate fields, with CRM field mappings and a validator.
+- **[Data Cleaning and Quality Check](https://github.com/tazmir5566/data-cleaning-quality-check)** — 20 messy rows cleaned to 18, with an issue log and cleaning rules, plus a small Python tool that repeats the cleaning, keeps the raw file and an audit log, checks email syntax and domain format (not deliverability), maps to CRM import files and builds a local QA dashboard.
+- **[Market Research Sample](https://github.com/tazmir5566/market-research-sample)** — 12 companies assessed against four criteria, with reasons and tests that re-check every rating against the written rules.
+
+The code in these repositories comes with automated tests and a GitHub Actions workflow.
+
+## Responsible data handling
+
+- No real personal data is published in these repositories. Sample people and companies are fictional and use reserved `.example` domains.
+- Client names are shown publicly only with written permission, and results are published only when they are verified and authorized.
+- An email is called verified only when a verification tool's result and date are on record. Catch-all or uncertain results are never presented as verified, and a missing email is marked "Not found", not guessed.
+- Tools here check formatting and syntax only. They do not claim an address can receive mail.
 
 ## Tools
 
@@ -44,9 +57,13 @@ Demonstration projects built with **synthetic data** — they show structure and
 | Enrichment | ContactOut, Lusha, RocketReach, Hunter, Snov.io |
 | Verification | MillionVerifier, NeverBounce, ZeroBounce |
 | Delivery | Google Sheets, Microsoft Excel |
+| QA scripts | Python (standard library), GitHub Actions |
 
 ## Contact
 
 Need a prospect list, a list cleaned, or research on a market or event?
 
-[Hire me on Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining) · [Email me](mailto:tazmir700@gmail.com)
+[Visit b2bleadwarriors.com](https://www.b2bleadwarriors.com/) · [Contact page](https://www.b2bleadwarriors.com/contact/) · [Hire me on Upwork](https://www.upwork.com/freelancers/tazmirleadgenerationdatamining)
+
+<!-- After GitHub Pages is switched on (Settings > Pages > Deploy from branch: main, /docs folder), add this line above:
+     [Portfolio site](https://tazmir5566.github.io/tazmir5566/) -->
